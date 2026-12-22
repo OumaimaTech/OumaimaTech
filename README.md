@@ -15,6 +15,16 @@ What does the Moroccan IT job market ask for? A team project that takes 5,000 jo
 
 `Python` `pandas` `DuckDB` `PostgreSQL` `Power BI`
 
+### 🩺 [Sentio](https://github.com/OumaimaTech/sentio-surveillance-tb)
+
+Where is tuberculosis spreading, and what comes next? A surveillance platform for the Tangier-Assilah area, built with Souhaila Benaouate. The public version runs on fictitious data only.
+
+- Interactive map of cases by commune
+- 3 anomaly detection methods and 3 forecasting models
+- Excel import, data quality checks, and PDF and Excel reports
+
+`Python` `Flask` `PostgreSQL` `Prophet` `XGBoost` `D3.js`
+
 ### ⚽ [Morocco vs France, World Cup 2026](https://github.com/OumaimaTech/maroc-vs-france-cdm2026)
 
 Who goes through? An ensemble of 5 models estimates each team's chances and explains them in an interactive dashboard.
