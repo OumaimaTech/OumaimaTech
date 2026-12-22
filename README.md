@@ -1,6 +1,6 @@
 # Hi, I'm Oumaima Ettalhi 👋
 
-**Data Analytics student at FST Tangier, Morocco** (Université Abdelmalek Essaâdi).
+**Engineering student at ENSI**, with a background in Data Analytics from FST Tangier, Morocco (Université Abdelmalek Essaâdi).
 I build data pipelines, dashboards and the web applications around them.
 
 ## Featured projects
