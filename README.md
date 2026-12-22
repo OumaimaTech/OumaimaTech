@@ -25,6 +25,16 @@ Who goes through? An ensemble of 5 models estimates each team's chances and expl
 
 `Python` `scikit-learn` `pandas` `Streamlit` `Plotly`
 
+### 💬 [Veloce](https://github.com/OumaimaTech/veloce-messagerie)
+
+A desktop messaging app with real-time chat, groups, file sharing, and audio and video calls. Built by a team of five at ENSI; I was responsible for the JavaFX interface.
+
+- Real-time messages over TLS, with history stored in SQLite
+- Voice messages, reactions, search and desktop notifications
+- 160 automated tests in version 2
+
+`Java` `JavaFX` `TCP sockets` `SQLite` `Maven`
+
 ### 🖥️ [Data-Center](https://github.com/OumaimaTech/Data-Center)
 
 A web app for managing data center resources: reservations, incidents, maintenance periods and usage statistics.
@@ -57,6 +67,12 @@ A university timetable manager with separate spaces for administrators, teachers
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square)
+
+**Desktop**
+
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-1B6AC6?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Web**
 
