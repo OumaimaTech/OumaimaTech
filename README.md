@@ -27,7 +27,7 @@ Who goes through? An ensemble of 5 models estimates each team's chances and expl
 
 ### 💬 [Veloce](https://github.com/OumaimaTech/veloce-messagerie)
 
-A desktop messaging app with real-time chat, groups, file sharing, and audio and video calls. Built by a team of five at ENSI; I was responsible for the JavaFX interface.
+A desktop messaging app with real-time chat, groups, file sharing, and audio and video calls. Built by a team of five at ENSI. I was the project lead, the main developer of version 2, and responsible for the JavaFX interface.
 
 - Real-time messages over TLS, with history stored in SQLite
 - Voice messages, reactions, search and desktop notifications
